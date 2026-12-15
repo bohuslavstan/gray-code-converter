@@ -62,6 +62,57 @@
 
         <button class="converter__submit" type="submit">Перетворити</button>
       </form>
+
+      <section
+        class="converter__generator"
+        aria-labelledby="gray-generator-title"
+      >
+        <h2 class="converter__generator-title" id="gray-generator-title">
+          Генератор коду Ґрея
+        </h2>
+        <p class="converter__generator-description">
+          Введи кількість бітів n, щоб згенерувати всі 2<sup>n</sup> кодові
+          слова. Для номера i використовується формула G(i) = i XOR (i &gt;&gt;
+          1).
+        </p>
+
+        <form class="converter__generator-form" novalidate>
+          <label class="converter__label" for="bit-count">
+            Кількість бітів n (від 1 до 10)
+          </label>
+          <input
+            class="converter__input converter__input--bit-count"
+            id="bit-count"
+            name="bit-count"
+            type="number"
+            min="1"
+            max="10"
+            step="1"
+            inputmode="numeric"
+            placeholder="Наприклад, 3"
+            aria-describedby="bit-count-error"
+            aria-invalid="false"
+            required
+          />
+          <p
+            class="converter__error"
+            id="bit-count-error"
+            role="alert"
+            hidden
+          ></p>
+          <button class="converter__submit" type="submit">
+            Згенерувати послідовність
+          </button>
+        </form>
+
+        <div class="converter__generator-result" hidden>
+          <p class="converter__generator-summary" aria-live="polite"></p>
+          <ol
+            class="converter__sequence"
+            aria-label="Послідовність коду Ґрея"
+          ></ol>
+        </div>
+      </section>
     </main>
   </body>
 </html>

@@ -147,6 +147,73 @@ body {
   display: none;
 }
 
+.converter__generator {
+  margin-top: 1.5rem;
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 1.25rem;
+  background: #fff;
+  box-shadow: 0 1.25rem 3rem rgb(30 41 59 / 10%);
+}
+
+.converter__generator-title {
+  margin: 0 0 0.6rem;
+  color: #172554;
+  font-size: 1.35rem;
+}
+
+.converter__generator-description {
+  margin: 0 0 1.25rem;
+  color: #526078;
+  line-height: 1.6;
+}
+
+.converter__generator-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.converter__generator-result {
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.converter__generator-result[hidden] {
+  display: none;
+}
+
+.converter__generator-summary {
+  margin: 0 0 0.75rem;
+  color: #334155;
+  font-weight: 650;
+}
+
+.converter__sequence {
+  max-height: 20rem;
+  margin: 0;
+  padding: 0.5rem 0.5rem 0.5rem 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
+  gap: 0.4rem 1rem;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  background: #f8fafc;
+}
+
+.converter__sequence li {
+  padding: 0.2rem 0;
+  color: #64748b;
+}
+
+.converter__sequence code {
+  color: #3730a3;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
 .converter__submit {
   min-height: 3rem;
   margin-top: 0.25rem;
