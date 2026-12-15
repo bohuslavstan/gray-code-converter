@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Перетворення кодів</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main class="converter">
+      <h1 class="converter__title">Перетворення кодів</h1>
+      <p class="converter__description">
+        Обери напрямок і введи послідовність нулів та одиниць.
+      </p>
+      <form class="converter__form" novalidate>
+        <fieldset class="converter__directions">
+          <legend class="converter__legend">Напрямок перетворення</legend>
+
+          <label class="converter__direction-option">
+            <input
+              class="converter__direction-radio"
+              type="radio"
+              name="direction"
+              value="binary-to-gray"
+              checked
+            />
+            Двійковий код у код Ґрея
+          </label>
+
+          <label class="converter__direction-option">
+            <input
+              class="converter__direction-radio"
+              type="radio"
+              name="direction"
+              value="gray-to-binary"
+            />
+            Код Ґрея у двійковий код
+          </label>
+        </fieldset>
+        <label class="converter__label" for="source-code">Вхідний код</label>
+        <input
+          class="converter__input converter__input--source"
+          id="source-code"
+          name="source-code"
+          type="text"
+          inputmode="numeric"
+          placeholder="Наприклад, 10110"
+          aria-describedby="source-error"
+          aria-invalid="false"
+        />
+        <p class="converter__error" id="source-error" role="alert" hidden></p>
+
+        <label class="converter__label" for="result-code">Результат</label>
+        <input
+          class="converter__input converter__input--result"
+          id="result-code"
+          name="result-code"
+          type="text"
+          readonly
+        />
+
+        <button class="converter__submit" type="submit">Перетворити</button>
+      </form>
+    </main>
+  </body>
+</html>
